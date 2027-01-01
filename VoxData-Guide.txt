@@ -2,7 +2,7 @@
 Designed by @Tantan CHENG
 
 安装
-1. 将 VoxData-Setup.exe 复制到本机。需要本地视觉复核时，先按文末步骤合并分卷，把 VoxData-Vision.zip 原样放在同一文件夹，保留文件名，无需解压。
+1. 将 VoxData-Setup.exe 复制到本机。需要本地视觉复核时，把 VoxData-Vision.zip 原样放在同一文件夹，保留文件名，无需解压。
 2. 双击 VoxData-Setup.exe，查看安装提示并确认。程序仅为当前 Windows 用户安装。此组内版未做数字签名，请核对来源与校验值。若单位电脑限制安装，请联系管理员。
 3. 安装后会自动打开本机浏览器。以后双击桌面上的「VoxData 组内版」。关闭网页后，程序仍在任务栏通知区域运行。等任务结束并保存后，右键托盘图标退出。
 
@@ -18,15 +18,3 @@ Designed by @Tantan CHENG
 
 本版本供组内科研使用，请保留署名。第三方组件遵循各自许可。
 
-
-## 可选本地视觉复核
-
-请下载全部 4 个分卷，放在与安装程序相同的新文件夹中。保留所有文件名，检查扩展名为 .001 至 .004。
-
-分卷位于 https://github.com/ok-fine-ok/VoxData-Release/releases/tag/v1.0.0
-
-在文件资源管理器地址栏输入 cmd 并按回车。在打开的窗口中复制下面一行并按回车。
-
-    copy /b VoxData-Vision.zip.001+VoxData-Vision.zip.002+VoxData-Vision.zip.003+VoxData-Vision.zip.004 VoxData-Vision.zip
-
-合并后应得到 1,978,513,119 字节的 VoxData-Vision.zip。SHA256.txt 中的模型校验值对应合并后的文件。无需解压，双击同一文件夹里的 VoxData-Setup.exe 即可一并安装。
